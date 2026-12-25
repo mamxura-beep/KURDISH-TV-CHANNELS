@@ -35,7 +35,23 @@ https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8?hdnea=e
 https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8?hdnea=exp=1796219499\~acl=/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8\~hmac=b21c04b3ab9b312a92f810faf4bc7b6ca6ab804c78bb69ff186ebbf4818cf653
 #EXTINF:-1,ZAROK TV
 https://hlspackager.akamaized.net/live/DB/ZAROK_TV/HLS/ZAROK_TV.m3u8?hdnea=exp=1796219559\~acl=/live/DB/ZAROK_TV/HLS/ZAROK_TV.m3u8\~hmac=d34c68c330add1e347fa1388a76708c9b1596334171dc71272425e27de9cd6df
+#EXTINF:-15,Ava Media TV
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-17,Khak TV
+http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8
+#EXTINF:-18,Afarin HD TV
+https://65f16f0fdfc51.streamlock.net:443/afarinTV/livestream/playlist.m3u8
+#EXTINF:-19,Payam tv
+https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
+#EXTINF:-20,Gali Kurdistan TV
+https://live.host247.net/gk/gksat/playlist.m3u8
+#EXTINF:-21,Kirkuk Satellite TV
+https://live.kirkuklive.live/hls/stream/index.m3u8
 #EXTINF:-1,ALYAUM TV
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8?hdnea=exp=1796219679\~acl=/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8\~hmac=d07cabea8f943283e35009ffd352c05cec7185bfc9e5920cc4b1c685ae5d19c5
+#EXTINF:-3,WelatTV
+https://stream.badinan.xyz/welat/tv/chunklist_w1721419603.m3u8
+#EXTINF:-11,GeleKurdistan
+https://live.host247.net/gk/gksat/chunklist_w1377661411.m3u8
 #EXTINF:-1,ARTA RADIO
 https://hlspackager.akamaized.net/live/DB/ARTA_RADIO/HLS/ARTA_RADIO.m3u8?hdnea=exp=1796219736\~acl=/live/DB/ARTA_RADIO/HLS/ARTA_RADIO.m3u8\~hmac=b00bd53c43d9c0876c1c4acf45fbb21c825f9ff424459241811aa84326750be3
