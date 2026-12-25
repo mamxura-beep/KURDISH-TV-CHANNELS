@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1,MEDMUSIC TV
+https://hlspackager.akamaized.net/live/DB/MED_MUSIC/HLS/MED_MUSIC.m3u8?hdnea=exp=1796219159\~acl=/live/DB/MED_MUSIC/HLS/MED_MUSIC.m3u8\~hmac=a64e9b857fb13c736c4eb05b6639400dfe8914790dce03ecb808b15637dd290f
+#EXTINF:-1,MEDYAHABER
+https://hlspackager.akamaized.net/live/DB/MEDYA_HABER/HLS/MEDYA_HABER.m3u8?hdnea=exp=1796215804\~acl=/live/DB/MEDYA_HABER/HLS/MEDYA_HABER.m3u8\~hmac=a175f7bcfdd3a6f67658f27a1074e1e1ec5e56c2e0e054eaa71eac5fdbafc6eb
+#EXTINF:-1,STERK TV
+https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8?hdnea=exp=1796218695\~acl=/live/DB/STERK_TV/HLS/STERK_TV.m3u8\~hmac=42bb64078c1409aca953c12234023cc23b1014199b0aad7178ad5607a4e678ac
+#EXTINF:-1,NUCE TV
+https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8?hdnea=exp=1796218751\~acl=/live/DB/NU_TV/HLS/NU_TV.m3u8\~hmac=9494bf3dcc41af54ec36e98b0892196c89de4c3ffe3a4f4cfaf84c1e195975f1
+#EXTINF:-1,ILKE TV
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+#EXTINF:-1,KOZA TV
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
+#EXTINF:-1,SERCEM TV
+https://canli.sercemtv.com.tr/hls/0/stream.m3u8
+#EXTINF:-1,CIRA TV
+https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8?hdnea=exp=1796218840\~acl=/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8\~hmac=afb12f1086a8b7b7902ae32b8b9555cd5dd857c334e1fed7c9509449d77fa8ef
+#EXTINF:-1,CHANNEL8
+https://hlspackager.akamaized.net/live/DB/CHANNEL_8/HLS/CHANNEL_8.m3u8?hdnea=exp=1796218915\~acl=/live/DB/CHANNEL_8/HLS/CHANNEL_8.m3u8\~hmac=9dac3461a687cc6fcdadacf89fab7d207b91904b15360f5980cfc0c5b1a32a12
+#EXTINF:-1,RONAHI TV
+https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8?hdnea=exp=1796219029\~acl=/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8\~hmac=6939295c229791c9fb2663d72fdb04e37741688f56f408090b56728dab57d8c1
+#EXTINF:-1,ROJAVA TV
+https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8?hdnea=exp=1796219068\~acl=/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8\~hmac=0dde9cbc5fc2b8d5d872834efe8355b93ff708a4170415feb12a5b2f365e49db
+#EXTINF:-1,WAAR TV
+https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8?hdnea=exp=1796219116\~acl=/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8\~hmac=3363ac071fccb0d69489ce533e79cbacf099fb96136fcb59c5bc78d1f31728af
+#EXTINF:-1,RUDAW TV
+https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8?hdnea=exp=1796219229\~acl=/live/DB/RUDAW/HLS/RUDAW.m3u8\~hmac=6d7e9869958b12f1d38a3c2593fa792d6a823cff619bec204409b7a43a2a7064
+#EXTINF:-1,JIN TV
+https://hlspackager.akamaized.net/live/DB/JIN_TV/HLS/JIN_TV.m3u8?hdnea=exp=1796219326\~acl=/live/DB/JIN_TV/HLS/JIN_TV.m3u8\~hmac=6a67ac74e770f48eafac6d9bb9f1c33abd310f087eeec0eefbd10a27f8c91bc9
+#EXTINF:-1,KURDSAT NEWS
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8?hdnea=exp=1796219413\~acl=/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8\~hmac=f9e79c5940780cf69e983098d6145e00450d23e57acd1e24ae9ccb3abae16ff2
+#EXTINF:-1,KURDSAT TV
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8?hdnea=exp=1796219461\~acl=/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8\~hmac=2efa4da0ff1a95b9240edc9ed7ab3a789fc54d44f01806bcb57172877477f242
+#EXTINF:-1,ZAGROS 24
+https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8?hdnea=exp=1796219499\~acl=/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8\~hmac=b21c04b3ab9b312a92f810faf4bc7b6ca6ab804c78bb69ff186ebbf4818cf653
+#EXTINF:-1,ZAROK TV
+https://hlspackager.akamaized.net/live/DB/ZAROK_TV/HLS/ZAROK_TV.m3u8?hdnea=exp=1796219559\~acl=/live/DB/ZAROK_TV/HLS/ZAROK_TV.m3u8\~hmac=d34c68c330add1e347fa1388a76708c9b1596334171dc71272425e27de9cd6df
+#EXTINF:-1,ALYAUM TV
+https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8?hdnea=exp=1796219679\~acl=/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8\~hmac=d07cabea8f943283e35009ffd352c05cec7185bfc9e5920cc4b1c685ae5d19c5
+#EXTINF:-1,ARTA RADIO
+https://hlspackager.akamaized.net/live/DB/ARTA_RADIO/HLS/ARTA_RADIO.m3u8?hdnea=exp=1796219736\~acl=/live/DB/ARTA_RADIO/HLS/ARTA_RADIO.m3u8\~hmac=b00bd53c43d9c0876c1c4acf45fbb21c825f9ff424459241811aa84326750be3
