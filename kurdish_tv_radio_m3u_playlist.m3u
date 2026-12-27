@@ -33,6 +33,8 @@ https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8?hdn
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8?hdnea=exp=1796219461\~acl=/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8\~hmac=2efa4da0ff1a95b9240edc9ed7ab3a789fc54d44f01806bcb57172877477f242
 #EXTINF:-1,ZAGROS 24
 https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8?hdnea=exp=1796219499\~acl=/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8\~hmac=b21c04b3ab9b312a92f810faf4bc7b6ca6ab804c78bb69ff186ebbf4818cf653
+#EXTINF:-1,ZAGROS TV
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
 #EXTINF:-1,ZAROK TV
 https://hlspackager.akamaized.net/live/DB/ZAROK_TV/HLS/ZAROK_TV.m3u8?hdnea=exp=1796219559\~acl=/live/DB/ZAROK_TV/HLS/ZAROK_TV.m3u8\~hmac=d34c68c330add1e347fa1388a76708c9b1596334171dc71272425e27de9cd6df
 #EXTINF:-1,NRT TV
