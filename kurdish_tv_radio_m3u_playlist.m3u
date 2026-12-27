@@ -57,6 +57,8 @@ http://baskhd.ddns.net:40/live/Derin/index.m3u8?checkedby:kurdtv1
 http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8
 #EXTINF:-1,Afarin HD TV
 https://65f16f0fdfc51.streamlock.net:443/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1,ROJHELAT TV
+https://hlspackager.akamaized.net/live/DB/ROJHELAT/HLS/ROJHELAT-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1,Payam tv
 https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
 #EXTINF:-1,Gali Kurdistan TV
