@@ -11,6 +11,8 @@ https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8?hdnea=exp=1796218
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 #EXTINF:-1,KOZA TV
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
+#EXTINF:-1,WAAR TV
+https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8?hdnea=exp=1796219116\~acl=/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8\~hmac=3363ac071fccb0d69489ce533e79cbacf099fb96136fcb59c5bc78d1f31728af
 #EXTINF:-1,SERCEM TV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1,CIRA TV
@@ -21,8 +23,6 @@ https://hlspackager.akamaized.net/live/DB/CHANNEL_8/HLS/CHANNEL_8.m3u8?hdnea=exp
 https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8?hdnea=exp=1796219029\~acl=/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8\~hmac=6939295c229791c9fb2663d72fdb04e37741688f56f408090b56728dab57d8c1
 #EXTINF:-1,ROJAVA TV
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8?hdnea=exp=1796219068\~acl=/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8\~hmac=0dde9cbc5fc2b8d5d872834efe8355b93ff708a4170415feb12a5b2f365e49db
-#EXTINF:-1,WAAR TV
-https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8?hdnea=exp=1796219116\~acl=/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8\~hmac=3363ac071fccb0d69489ce533e79cbacf099fb96136fcb59c5bc78d1f31728af
 #EXTINF:-1,RUDAW TV
 https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8?hdnea=exp=1796219229\~acl=/live/DB/RUDAW/HLS/RUDAW.m3u8\~hmac=6d7e9869958b12f1d38a3c2593fa792d6a823cff619bec204409b7a43a2a7064
 #EXTINF:-1,JIN TV
