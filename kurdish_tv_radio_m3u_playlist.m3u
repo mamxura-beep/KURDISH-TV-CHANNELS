@@ -63,6 +63,8 @@ https://65f16f0fdfc51.streamlock.net:443/afarinTV/livestream/playlist.m3u8
 https://hlspackager.akamaized.net/live/DB/ROJHELAT/HLS/ROJHELAT-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1,Payam tv
 https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
+#EXTINF:-1,HALABJA TV
+http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
 #EXTINF:-1,Gali Kurdistan TV
 https://live.host247.net/gk/gksat/playlist.m3u8
 #EXTINF:-1,Kirkuk Satellite TV
