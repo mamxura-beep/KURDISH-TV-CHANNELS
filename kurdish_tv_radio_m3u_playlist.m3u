@@ -37,6 +37,8 @@ https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8?hdnea=exp
 https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
 #EXTINF:-1,ZAROK TV
 https://hlspackager.akamaized.net/live/DB/ZAROK_TV/HLS/ZAROK_TV.m3u8?hdnea=exp=1796219559\~acl=/live/DB/ZAROK_TV/HLS/ZAROK_TV.m3u8\~hmac=d34c68c330add1e347fa1388a76708c9b1596334171dc71272425e27de9cd6df
+#EXTINF:-1,ZAROK TV SORANI
+https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1,NRT TV
 https://hlspackager.akamaized.net//live//DB//NRT_HD//HLS//NRT_HD-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1,KURD CHANNEL HD
