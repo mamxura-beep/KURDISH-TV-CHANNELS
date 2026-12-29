@@ -44,7 +44,7 @@ https://hlspackager.akamaized.net//live//DB//NRT_HD//HLS//NRT_HD-avc1_2500000=10
 #EXTINF:-1,KURD CHANNEL HD
 https://kurdchhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,SIMAY TV
-https://simaytv.akamaized.net/hls/live/a162cb6c-3be1-4e57-87dc-a75a50b3b8d9/simayhls/36/media.m3u8
+https://simaytv.akamaized.net/hls/live/a162cb6c-3be1-4e57-87dc-a75a50b3b8d9/simayhls/index.m3u8
 #EXTINF:-1,4KURD
 https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1,KOMALA
